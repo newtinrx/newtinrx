@@ -74,7 +74,7 @@ Agendamento online para salões e estúdios · em beta
 ## `ferramentas.ts`
 
 <div align="center">
-  <img src="assets/ferramentas.svg" width="100%" alt="Photoshop, After Effects, Premiere, Figma, Canva, Lovable, React, TypeScript, Tailwind, Supabase, Vercel, GitHub, Meta Ads, Google Ads, n8n">
+  <img src="assets/ferramentas.svg" width="100%" alt="Photoshop, After Effects, Premiere, Figma, Canva, React, TypeScript, Tailwind, Supabase, Vercel, GitHub, Meta Ads, Google Ads, n8n">
 </div>
 
 ## `contato`
